@@ -4,11 +4,11 @@ void main(){
   
   result = calculatePerimeter(10,5,false);
   print('The Perimeter of the Square is ' + result.toString());
-  
+   
 }
 
 double calculatePerimeter(double width, height, bool isSquare){
-  double perimeter;
+  double perimeter; 
   if (isSquare){
   perimeter = (4 * width);
   }
